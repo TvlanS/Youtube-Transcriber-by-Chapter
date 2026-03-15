@@ -1,0 +1,18 @@
+
+# Create class to split metadata
+    # Output in Json
+# Create class to merge metadata and download data
+    # Option for json and pdf
+# Create a class merging class 1 and 2 , create a class to download the subtitle
+# Create a CLI version
+# Create a gradio version
+
+
+Folder
+    - Utils
+        - split
+        - Timeline
+        - merge data
+    - Gradio
+    -CLI
+    - Requirement
