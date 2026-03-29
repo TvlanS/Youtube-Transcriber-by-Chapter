@@ -31,7 +31,7 @@ A Python tool that extracts subtitles, metadata, and chapter information from Yo
 2. Import the pipeline and run it with a YouTube URL:
 
 ```python
-from utils.pipeline import YT_Pipeline
+from utils.main import YT_Pipeline
 
 url = "https://www.youtube.com/watch?v=..."
 pipeline = YT_Pipeline(url)
